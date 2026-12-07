@@ -1,0 +1,28 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card.json",
+  "name": "alamineacademy-site",
+  "display_name": "DAARA Al Amine Academy — Site public",
+  "description": "Site public du DAARA Al Amine Academy (école coranique privée, Dakar, Sénégal). Ne fait pas tourner de serveur MCP distant (transport JSON-RPC/SSE) : les informations sont exposées comme ressources HTTP lisibles par les agents (pages HTML, llms.txt, représentation Markdown de l'accueil), et quelques outils en lecture sont enregistrés côté navigateur via l'API WebMCP (navigator.modelContext) pour les agents qui naviguent la page.",
+  "version": "1.0.0",
+  "endpoint": "https://alamineacademy.com/",
+  "transport": "none",
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "tools_note": "Les outils (get_business_info, list_programs, open_whatsapp_contact) sont enregistrés côté client via l'API expérimentale WebMCP (navigator.modelContext.registerTool) lorsqu'un agent navigateur la supporte ; ce serveur ne les expose pas via un point d'accès JSON-RPC distant.",
+  "resources": [
+    { "name": "llms.txt", "url": "https://alamineacademy.com/llms.txt", "description": "Résumé structuré du site pour les agents IA (llms.txt)." },
+    { "name": "homepage-markdown", "url": "https://alamineacademy.com/", "description": "Représentation Markdown de la page d'accueil, servie quand l'en-tête Accept demande text/markdown." },
+    { "name": "sitemap", "url": "https://alamineacademy.com/sitemap.xml", "description": "Plan du site." }
+  ],
+  "contact": {
+    "email": "contact@alamineacademy.com",
+    "url": "https://alamineacademy.com/contact"
+  },
+  "legal": {
+    "terms_url": "https://alamineacademy.com/mentions-legales",
+    "privacy_url": "https://alamineacademy.com/mentions-legales"
+  }
+}

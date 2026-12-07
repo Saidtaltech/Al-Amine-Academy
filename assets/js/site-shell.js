@@ -348,8 +348,9 @@
     +     '<div class="border-t border-slate-800 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-slate-400">'
     +       '<p data-i18n="footer.copyright">© 2022–2026 DAARA Al Amine Academy. Tous droits réservés.</p>'
     +       '<div class="flex gap-6">'
-    +         '<a href="mailto:contact@alamineacademy.com?subject=Politique%20de%20confidentialit%C3%A9" data-i18n="footer.privacy">Politique de confidentialité</a>'
-    +         '<a href="mailto:contact@alamineacademy.com?subject=Conditions%20d%27utilisation" data-i18n="footer.terms">Conditions d\'utilisation</a>'
+    +         '<a href="' + ASSET_PREFIX + 'mentions-legales" data-i18n="footer.privacy">Politique de confidentialité</a>'
+    +         '<a href="' + ASSET_PREFIX + 'mentions-legales" data-i18n="footer.terms">Conditions d\'utilisation</a>'
+    +         '<a href="' + ASSET_PREFIX + 'mentions-legales" data-i18n="footer.legal">Mentions légales</a>'
     +       '</div>'
     +     '</div>'
     +   '</div>'
@@ -666,6 +667,83 @@
     else fn();
   }
 
+  /* ==================== WEBMCP — outils exposés aux agents navigateur =====
+     API expérimentale (navigator.modelContext.registerTool). Absente de la
+     quasi-totalité des navigateurs actuels : tout est protégé par une
+     détection de fonctionnalité et ne fait rien si l'API n'existe pas. */
+  function registerWebMcpTools() {
+    try {
+      if (!navigator.modelContext || typeof navigator.modelContext.registerTool !== 'function') return;
+      if (window.__aaaWebMcpRegistered) return;
+      window.__aaaWebMcpRegistered = true;
+
+      navigator.modelContext.registerTool({
+        name: 'get_business_info',
+        description: "Retourne les coordonnées officielles du DAARA Al Amine Academy (adresses, téléphone, WhatsApp, e-mail, réseaux sociaux, pages à propos et mentions légales) pour vérifier qu'il s'agit d'une entreprise réelle.",
+        inputSchema: { type: 'object', properties: {} },
+        execute: function () {
+          return Promise.resolve({
+            name: 'DAARA Al Amine Academy',
+            type: 'École coranique privée (daara moderne)',
+            founded: 2024,
+            addresses: [
+              'Cité des Magistrats, Derrière Kër Yoff, Dakar, Sénégal',
+              'Cité SOCABEG, Dakar, Sénégal',
+              'Villa de la Petite Côte, Ngérigne, Mbour, Sénégal'
+            ],
+            phone: '+221 77 774 37 00',
+            whatsapp: 'https://wa.me/221777743700',
+            email: 'contact@alamineacademy.com',
+            website: 'https://alamineacademy.com',
+            social: {
+              facebook: 'https://www.facebook.com/DaaraAlAmineAcademy',
+              instagram: 'https://www.instagram.com/alamineacademy',
+              tiktok: 'https://www.tiktok.com/@alamineacademy'
+            },
+            about_url: 'https://alamineacademy.com/a-propos',
+            contact_url: 'https://alamineacademy.com/contact',
+            legal_url: 'https://alamineacademy.com/mentions-legales'
+          });
+        }
+      });
+
+      navigator.modelContext.registerTool({
+        name: 'list_programs',
+        description: 'Liste les programmes proposés par le DAARA Al Amine Academy, avec description et page de détail.',
+        inputSchema: { type: 'object', properties: {} },
+        execute: function () {
+          return Promise.resolve({
+            programs: [
+              { name: 'Internat Tahfiz', description: 'Mémorisation intensive du Coran avec hébergement, filles et garçons.', url: 'https://alamineacademy.com/programme-internat' },
+              { name: 'Programme Mixte', description: 'Coran + cursus académique sénégalais officiel (CFEE, BFEM).', url: 'https://alamineacademy.com/programme-mixte' },
+              { name: 'Cours en Ligne', description: 'Mémorisation du Coran à distance, accessible depuis partout.', url: 'https://alamineacademy.com/programme-cours-en-ligne' },
+              { name: 'Cours Gratuits', description: "Accès libre à l'éducation islamique de base.", url: 'https://alamineacademy.com/programme-cours-gratuits' },
+              { name: 'Camp de Vacances', description: 'Camp de vacances islamique (Coran, sport, natation), deux sites.', url: 'https://alamineacademy.com/camp-vacances' }
+            ]
+          });
+        }
+      });
+
+      navigator.modelContext.registerTool({
+        name: 'open_whatsapp_contact',
+        description: "Ouvre une conversation WhatsApp pré-remplie avec le DAARA Al Amine Academy, pour une question d'admission ou d'information générale.",
+        inputSchema: {
+          type: 'object',
+          properties: {
+            message: { type: 'string', description: "Message à pré-remplir, ex. « Je souhaite des informations sur l'internat. »" }
+          },
+          required: ['message']
+        },
+        execute: function (input) {
+          var msg = (input && input.message) || 'As salamu alaykum, je souhaite des informations sur vos programmes.';
+          var url = 'https://wa.me/221777743700?text=' + encodeURIComponent(msg);
+          window.open(url, '_blank', 'noopener');
+          return Promise.resolve({ opened: url });
+        }
+      });
+    } catch (e) { /* API expérimentale : on ignore silencieusement */ }
+  }
+
   ready(function () {
     inject();
     bindScroll();
@@ -677,6 +755,7 @@
     bindImageLoading();
     bindNavLoadingBar();
     bindCtaLoadingFeedback();
+    registerWebMcpTools();
     if (typeof window.applyTranslations === 'function') {
       try { window.applyTranslations(); } catch (e) { /* ignore */ }
     }

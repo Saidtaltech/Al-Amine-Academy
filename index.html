@@ -233,6 +233,18 @@
   <div id="aaa-navbar"></div>
   <div class="h-20"></div>
 
+  <!-- Repli sans JavaScript : la navigation et le pied de page réels sont injectés
+       par assets/js/site-shell.js. Les robots et agents qui ne lisent pas le JS
+       (certains crawlers IA) doivent tout de même trouver ces pages depuis le
+       code source brut de l'accueil. -->
+  <noscript>
+    <nav aria-label="Navigation principale (repli)" style="padding:12px 16px;background:#0A1F3D;text-align:center">
+      <a href="a-propos" style="color:#fff;margin:0 10px">À propos</a>
+      <a href="contact" style="color:#fff;margin:0 10px">Contact</a>
+      <a href="mentions-legales" style="color:#fff;margin:0 10px">Mentions légales</a>
+    </nav>
+  </noscript>
+
   <!-- Bannière recrutement — page d'accueil uniquement, distincte de la
        bannière sanitaire sitewide (#aaa-announce, injectée par site-shell.js). -->
   <div id="aaa-recrutement-banner" class="relative" style="background:linear-gradient(90deg,#0A1F3D,#12345c)">
