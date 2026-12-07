@@ -1,6 +1,9 @@
 # DAARA Al Amine Academy — robots.txt
 User-agent: *
 Allow: /
+# Content Signals (draft) : le contenu peut être indexé pour la recherche,
+# mais pas utilisé pour entraîner des modèles d'IA sans accord préalable.
+Content-Signal: search=yes, ai-train=no
 
 # Pages internes / techniques à ne pas indexer
 Disallow: /Information_Sheet_Al_Amine_Academy.html

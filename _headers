@@ -6,6 +6,12 @@
   Permissions-Policy: geolocation=(), microphone=(), camera=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
+# Agents IA : annonce des représentations alternatives de l'accueil (RFC 8288).
+# Netlify _headers ne permet pas de négocier le contenu par en-tête Accept
+# (ceci nécessiterait une Edge Function) ; le Link header reste toujours utile.
+/
+  Link: </llms.txt>; rel="alternate"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"
+
 /assets/img/*
   Cache-Control: public, max-age=15552000
 

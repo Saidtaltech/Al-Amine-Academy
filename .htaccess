@@ -11,6 +11,14 @@ ErrorDocument 404 /404.html
 # ----------------------------------------------------------------------
 <IfModule mod_rewrite.c>
     RewriteEngine On
+
+    # ----------------------------------------------------------------------
+    # Agents IA : servir une représentation Markdown de l'accueil quand
+    # l'en-tête Accept le demande (coûte beaucoup moins de tokens que le HTML).
+    # ----------------------------------------------------------------------
+    RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+    RewriteRule ^$ index.md [L]
+
     RewriteCond %{HTTPS} off
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
@@ -82,6 +90,16 @@ ErrorDocument 404 /404.html
     Header set X-Frame-Options "SAMEORIGIN"
     Header set Referrer-Policy "strict-origin-when-cross-origin"
     Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+    # Agents IA : annonce des représentations alternatives de l'accueil (RFC 8288).
+    <FilesMatch "^index\.(html|md)$">
+        Header add Link '</llms.txt>; rel="alternate"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"'
+    </FilesMatch>
+</IfModule>
+
+# Type MIME correct pour la représentation Markdown de l'accueil.
+<IfModule mod_mime.c>
+    AddType text/markdown .md
 </IfModule>
 
 # Bloquer l'accès au .git et autres fichiers sensibles
