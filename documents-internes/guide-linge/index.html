@@ -461,7 +461,7 @@ const toc=document.getElementById('toc'),bar=document.getElementById('bar');
 toc.innerHTML=S.map((s,i)=>`<li><a href="#${s[0]}"><b>${i+1}</b><span>${s[1]}<small>${s[2]}</small></span></a></li>`).join('');
 bar.innerHTML=`<a href="#sommaire"><b>≡</b>Sommaire</a>`+S.map((s,i)=>`<a href="#${s[0]}" data-id="${s[0]}"><b>${i+1}</b>${s[1]}</a>`).join('');
 const links=[...bar.querySelectorAll('a[data-id]')];
-const secObs=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;for(const a of links){const on=a.dataset.id===e.target.id;a.toggleAttribute('aria-current',on);if(on){a.setAttribute('aria-current','true');a.scrollIntoView({inline:'center',block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}}},{rootMargin:'-45% 0px -50% 0px'});
+const secObs=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;for(const a of links){const on=a.dataset.id===e.target.id;a.toggleAttribute('aria-current',on);if(on){a.setAttribute('aria-current','true');const r=a.getBoundingClientRect(),br=bar.getBoundingClientRect();bar.scrollBy({left:r.left-br.left-(br.width-r.width)/2,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}}},{rootMargin:'-45% 0px -50% 0px'});
 S.forEach(s=>{const el=document.getElementById(s[0]);if(el)secObs.observe(el)});
 const fab=document.getElementById('fab');
 const tocObs=new IntersectionObserver(es=>{for(const e of es)fab.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)});
