@@ -17,7 +17,7 @@ Cette note corrige les approximations de la note précédente (`NOTE-NOUVEAUTES-
 ## 3. Externat : uniquement pour le Programme Mixte, et uniquement la partie académique
 
 - Le **Tahfiz n'a pas d'externat** — il est internat uniquement (garçons à SOCABEG, filles à la Cité des Magistrats).
-- Seul le **Programme Mixte** propose un externat, et cet externat concerne **uniquement les matières académiques (8h–13h)** — **pas de Coran** pour les externes du Programme Mixte.
+- Seul le **Programme Mixte** propose un externat : cours académiques (8h–15h) **puis mémorisation du Coran (15h–17h)**. Correction du 21/12/2026 : contrairement à ce qui était écrit ici, l'externat a bien une mémorisation du Coran l'après-midi.
 - Tarifs de cet externat (académique seul, Programme Mixte) :
   | Poste | Montant |
   |---|---|
@@ -45,6 +45,6 @@ Cette note corrige les approximations de la note précédente (`NOTE-NOUVEAUTES-
 - [ ] Retirer toute mention "réservé aux garçons" sur Tahfiz Internat et Programme Mixte — préciser plutôt "internat garçons à SOCABEG / internat filles à la Cité des Magistrats".
 - [ ] Ajouter la précision : filles du Mixte internes → cours académiques à SOCABEG (8h–13h), Coran à la Cité des Magistrats.
 - [ ] Retirer toute mention d'un externat Tahfiz (n'existe pas).
-- [ ] Préciser que l'externat Programme Mixte est académique uniquement (pas de Coran).
+- [x] Préciser que l'externat Programme Mixte est académique (8h-15h) puis Coran (15h-17h).
 - [ ] Corriger le tarif internat Tahfiz : 110 000 FCFA/mois (au lieu de 125 000 affiché par erreur).
 - [ ] Corriger le tarif Taekwondo : 2 500 FCFA/mois, non inclus, sur la page Programme Mixte.

@@ -61,7 +61,7 @@ Depuis la rentrée 2026, l'école fonctionne sur **deux sites**, avec une sépar
 - **Adresse** : Cité SOCABEG, Dakar.
 - Repères : à 60 secondes du stade, à 5 minutes à pied de l'internat de la Cité des Magistrats.
 - **Internat garçons** — Tahfiz & Programme Mixte (garçons).
-- **Externat Programme Mixte** (académique uniquement, 8h–13h) — ouvert à tous, filles et garçons.
+- **Externat Programme Mixte** (académique 8h–15h + Coran 15h–17h) — ouvert à tous, filles et garçons.
 - Lien Google Maps : https://maps.app.goo.gl/qd3m2HHquPa8QXCm7
 
 ### 3.3 Villa de la Petite Côte — Ngérigne, Mbour *(Nouveau local actuel)*
@@ -111,8 +111,8 @@ Le Tahfiz et le Programme Mixte restent ouverts aux garçons **et** aux filles. 
   - Lieu : garçons → internat Cité SOCABEG ; filles → internat Cité des Magistrats (Coran sur place, déplacement encadré chaque matin vers la Cité SOCABEG pour l'académique 8h–13h).
   - Retour en famille : chaque quinzaine.
 
-  **B. Externat** (académique uniquement — pas de Coran pour les externes)
-  - Ouvert à tous (filles et garçons), cours académiques uniquement, 8h–13h, à la Cité SOCABEG.
+  **B. Externat** (académique + mémorisation du Coran)
+  - Ouvert à tous (filles et garçons), cours académiques de 8h à 15h puis mémorisation du Coran de 15h à 17h, à la Cité SOCABEG.
   - **Scolarité : 45 000 FCFA/mois**
   - **Cantine : 20 000 FCFA/mois**
   - Total externat : 65 000 FCFA/mois
@@ -201,7 +201,7 @@ R : 110 000 FCFA/mois (100 000 F de scolarité + 10 000 F de frais annexes oblig
 R : 120 000 FCFA/mois (115 000 F de scolarité + 5 000 F de linge obligatoire ; le goûter est offert). Inscription : 55 000 F (réinscription) ou 95 000 F (nouvelle inscription).
 
 **Q : Quel est le tarif du Programme Mixte Externat ?**
-R : 65 000 FCFA/mois (45 000 F scolarité + 20 000 F cantine), cours académiques uniquement de 8h à 13h, sans Coran.
+R : 65 000 FCFA/mois (45 000 F scolarité + 20 000 F cantine), cours académiques de 8h à 15h puis mémorisation du Coran de 15h à 17h.
 
 **Q : Le Tahfiz propose-t-il un externat ?**
 R : Non, le Tahfiz est un programme internat uniquement.
