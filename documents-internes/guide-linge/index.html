@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Guide du linge – Internat Al Amine Academy</title>
+<meta name="claude:search" content="Guide pratique du linge de l'internat, pensé pour le téléphone et l'impression. Un sommaire en tuiles mène à chaque étape : paniers, tri, utilisation de la machine à laver à chargement par le haut, programmes, précautions, planning de la semaine et contrôle du soir. Page aux couleurs bleu et or, avec les photos de la machine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1b21);
+--soft:light-dark(#eef6f8,#132c35);
+--card:light-dark(#ffffff,#183641);
+--ink:light-dark(#14252b,#eaf2f4);
+--mute:light-dark(#465a60,#b3c6cb);
+--line:light-dark(#d3e3e8,#2a4b57);
+--blue:#1e7a9a;--blue-d:#155a72;
+--link:light-dark(#155a72,#8fd2e8);
+--gold:#f4c640;
+--girls:light-dark(#fbeef3,#3a2230);--girls-ink:light-dark(#8a2c55,#f3b3cf);
+--warn:light-dark(#fff5d6,#3a3214)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--gold);color:#14252b;padding:12px 16px;border-radius:10px;font-weight:700;z-index:20}
+.skip:focus{top:12px}
+
+/* En-tête */
+header.top{background:var(--blue);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:12px;padding-block:12px}
+header.top img{width:44px;height:44px;border-radius:50%;background:#fff;flex:none}
+header.top b{font-weight:700;font-size:16px;display:block;line-height:1.2}
+header.top span{font-size:13px;opacity:.9}
+
+/* Hero : texte d'abord sur mobile */
+.hero{background:linear-gradient(180deg,var(--blue),var(--blue-d));color:#fff;padding:22px 0 28px}
+.hero .wrap{display:grid;gap:20px}
+.hero h1{font-size:32px;line-height:1.08;font-weight:800;margin:0 0 12px}
+.hero p{margin:0 0 14px;max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.facts li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;line-height:1.3}
+.facts strong{display:block;color:var(--gold);font-size:18px}
+.hero figure{margin:0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero figcaption{background:var(--gold);color:#14252b;font-size:13px;font-weight:600;padding:8px 12px}
+
+/* Barre de navigation collante */
+nav.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.06)}
+nav.bar .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+nav.bar .wrap::-webkit-scrollbar{display:none}
+nav.bar a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;background:var(--soft);color:var(--link);font-size:14px;font-weight:700;text-decoration:none;border:2px solid transparent}
+nav.bar a b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px}
+nav.bar a[aria-current=true]{background:var(--blue);color:#fff;border-color:var(--gold)}
+nav.bar a[aria-current=true] b{background:var(--gold);color:#14252b}
+
+/* Sommaire en tuiles */
+#sommaire{padding:24px 0 28px;background:var(--soft)}
+#sommaire h2{margin-bottom:4px}
+.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:14px 0 0;padding:0}
+.toc a{display:flex;gap:10px;align-items:center;min-height:64px;height:100%;padding:12px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.toc a:active{transform:scale(.98)}
+.toc b{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--gold);color:#14252b;font-weight:800}
+.toc span{font-weight:700;font-size:15px;line-height:1.25}
+.toc small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+
+/* Sections */
+main section{padding:30px 0;border-bottom:1px solid var(--line)}
+main section:nth-of-type(odd){background:var(--soft)}
+h2{font-size:26px;line-height:1.15;margin:0 0 8px;color:var(--link);display:flex;align-items:center;gap:10px}
+h2 .n{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--gold);color:#14252b;font-size:17px;font-weight:800}
+h3{font-size:19px;line-height:1.25;margin:24px 0 10px}
+.lead{color:var(--mute);max-width:68ch;margin:0 0 18px}
+.top-link{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;font-size:14px;font-weight:700;text-decoration:none}
+.stack-list{display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h4{margin:0 0 4px;font-size:16px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.people{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.people li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 12px;border-radius:12px;background:var(--soft)}
+.people span{font-weight:700;line-height:1.3}
+.people small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+.people a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.people a::before{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z'/%3E%3C/svg%3E") center/contain no-repeat}
+@media print{.people a{background:none;color:inherit;padding:0;min-height:0}}
+ul.clean{margin:0;padding-left:20px}
+ul.clean li{margin:8px 0}
+
+/* Paniers */
+.tags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.tags li{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;font-size:13px;font-weight:600}
+.tags b{display:grid;place-items:center;min-width:48px;height:48px;padding:0 8px;border-radius:12px;background:var(--blue);color:#fff;font-size:20px}
+
+/* Étapes numérotées */
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:12px}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+ol.steps>li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#14252b;font-weight:800}
+ol.steps p{margin:7px 0 0}
+
+/* Étapes avec photo : photo à gauche sur mobile */
+.photosteps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:12px}
+.photosteps li{counter-increment:s;display:grid;grid-template-columns:38% minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.photosteps img{width:100%;height:100%;min-height:150px;object-fit:cover}
+.photosteps div{padding:12px}
+.photosteps div::before{content:"Étape " counter(s);display:inline-block;background:var(--gold);color:#14252b;font-size:13px;font-weight:800;border-radius:8px;padding:2px 8px}
+.photosteps p{margin:8px 0 0;font-size:16px}
+
+/* Programmes en cartes */
+.prog{display:grid;gap:12px}
+.prog article{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:14px;padding:14px 16px}
+.prog article.s{border-left-color:var(--gold)}
+.prog h4{margin:0 0 6px;font-size:17px}
+.prog dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}
+.prog dt{color:var(--mute);font-weight:600}
+.prog dd{margin:0;font-weight:700}
+
+.alert{background:var(--warn);border-left:6px solid var(--gold);border-radius:14px;padding:16px;margin:0 0 18px}
+.alert strong{display:block;font-size:17px;margin-bottom:4px}
+.alert p{margin:0}
+
+figure.ph{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+figure.ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figure.ph figcaption{padding:10px 14px;font-size:14px;color:var(--mute)}
+
+/* Planning */
+.days{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.days li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.days .d{font-weight:800;font-size:15px;line-height:1.2}
+.days .who2{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;margin-bottom:4px;background:var(--blue);color:#fff}
+.days li.f{background:var(--girls);border-color:transparent}
+.days li.f .who2{background:var(--girls-ink);color:light-dark(#fff,#3a2230)}
+.days li.t{border-style:dashed}
+.days li.t .who2{background:transparent;color:var(--mute);border:1px solid var(--line)}
+.days p{margin:0;font-size:15px}
+
+/* Tableau du cahier */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;min-width:640px;border-collapse:collapse;background:var(--card);font-size:14px}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--blue);color:#fff;font-weight:700}
+td{height:44px}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+
+ul.check{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.check li{display:flex;gap:12px;align-items:center;min-height:52px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600}
+ul.check li::before{content:"";flex:none;width:24px;height:24px;border:2px solid var(--blue);border-radius:6px}
+
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:15;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border-radius:999px;background:var(--gold);color:#14252b;font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+.fab.on{opacity:1;pointer-events:auto}
+.fab svg{width:18px;height:18px}
+
+footer{background:var(--blue-d);color:#fff;padding:24px 0 90px;font-size:14px}
+footer .wrap{display:grid;gap:6px}
+footer b{color:var(--gold)}
+
+/* Tablette et ordinateur */
+@media(min-width:700px){
+ body{font-size:17px}
+ .hero{padding:36px 0 44px}
+ .hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:32px}
+ .hero h1{font-size:46px}
+ .hero figure img{aspect-ratio:4/5}
+ .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .toc{grid-template-columns:repeat(3,minmax(0,1fr))}
+ h2{font-size:30px}
+ .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+ .stack-list.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tags{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .photosteps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .prog{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .days{grid-template-columns:repeat(2,minmax(0,1fr))}
+ main section{padding:44px 0}
+}
+@media(min-width:1000px){
+ .toc{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .photosteps{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .photosteps li{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+ .photosteps img{aspect-ratio:3/4;height:auto}
+ .stack-list.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fab{display:none}
+}
+@media print{nav.bar,.fab,.top-link,.skip{display:none}main section{break-inside:avoid-page;padding:16px 0}.hero{padding:12px 0}body{font-size:12px}#sommaire{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fab{transition:none}.toc a:active{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#sommaire">Aller au sommaire</a>
+
+<header class="top"><div class="wrap">
+<img src="img/logo.png" alt="Logo Al Amine Academy">
+<div><b>Al Amine Academy</b><span>Internat · Unité de linge</span></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<h1>Guide du linge de l’internat</h1>
+<p>Collecter, trier, laver, sécher et rendre le linge des élèves, étape par étape. À garder sur son téléphone ou à afficher dans la buanderie.</p>
+<ul class="facts">
+<li><strong>13 kg</strong>Machine Samsung</li>
+<li><strong>1 panier</strong>par chambre</li>
+<li><strong>4 chambres</strong>lavées à la fois</li>
+<li><strong>2 rinçages</strong>au minimum</li>
+</ul>
+</div>
+<figure><img src="img/face-c.jpg" alt="La machine à laver Samsung de l’internat, vue de face"><figcaption>Samsung WA13T5260BY · chargement par le haut</figcaption></figure>
+</div></div>
+
+<nav class="bar" aria-label="Navigation rapide"><div class="wrap" id="bar"></div></nav>
+
+<section id="sommaire" aria-labelledby="t-som"><div class="wrap">
+<h2 id="t-som">Sommaire</h2>
+<p class="lead" style="margin:0">Touchez une étape pour y aller directement.</p>
+<ol class="toc" id="toc"></ol>
+</div></section>
+
+<main>
+<section id="roles"><div class="wrap">
+<h2><span class="n">1</span>Qui fait quoi</h2>
+<p class="lead">Chacun a sa part du travail. Le linge avance jour et nuit.</p>
+<div class="stack-list g2">
+<div class="card"><h4>Travailleurs du linge</h4><p>Le matin : retirent le linge lavé la veille, l’étendent sur la terrasse, chargent le groupe suivant, plient et rendent le linge.</p>
+<ul class="people">
+<li><span>Abdou Karim TOURÉ</span><a href="tel:+221776592286">77 659 22 86</a></li>
+<li><span>Mamadian BAH</span><a href="tel:+221766993014">76 699 30 14</a></li>
+</ul></div>
+<div class="card"><h4>Élève chargé de la nuit</h4><p>Le soir : lance les lavages en attente.</p>
+<ul class="people">
+<li><span>Mouhamed Ousmane THIAM<small>Élève du dortoir 1</small></span></li>
+</ul></div>
+<div class="card"><h4>Surveillante des petits</h4><p>Met les habits souillés des petits dans un sac noir.</p>
+<ul class="people">
+<li><span>Ya Seyda 7H</span></li>
+</ul></div>
+<div class="card"><h4>Surveillants des dortoirs</h4><p>Veillent à ce que chaque chambre remplisse son panier, et rien d’autre.</p>
+<ul class="people">
+<li><span>Alioune CAMARA<small>Dortoir 1</small></span><a href="tel:+221783901630">78 390 16 30</a></li>
+<li><span>Abdoul Aziz BA<small>Dortoir 2</small></span><a href="tel:+221771282436">77 128 24 36</a></li>
+<li><span>Oustaz Louqmane YAGUE<small>Dortoir 3</small></span><a href="tel:+221763042558">76 304 25 58</a></li>
+<li><span>Malado BA<small>Rez-de-chaussée</small></span><a href="tel:+221766035826">76 603 58 26</a></li>
+</ul></div>
+</div>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="machine"><div class="wrap">
+<h2><span class="n">2</span>La machine et le matériel</h2>
+<p class="lead">Une seule machine, à chargement par le haut, de 13 kg au maximum.</p>
+<div class="two">
+<ul class="clean">
+<li><b>Machine :</b> Samsung WA13T5260BY, 13 kg au maximum, 220-240 V, 500 W.</li>
+<li><b>Arrivée d’eau :</b> un robinet au mur, derrière la machine.</li>
+<li><b>Électricité :</b> une prise au mur et un interrupteur mural (bouton vert et bouton rouge).</li>
+<li><b>Évacuation :</b> un tuyau gris qui descend dans l’évacuation au sol.</li>
+<li><b>Paniers :</b> un panier marqué par chambre.</li>
+<li><b>Sacs noirs</b> (sacs poubelle) pour les habits souillés.</li>
+<li><b>Lignes de séchage</b> sur la terrasse.</li>
+</ul>
+<figure class="ph"><img src="img/etiquette-c.jpg" alt="L’étiquette de la machine : Samsung WA13T5260BY, 13,0 kg" loading="lazy"><figcaption>L’étiquette de la machine : modèle WA13T5260BY, 13,0 kg.</figcaption></figure>
+</div>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="paniers"><div class="wrap">
+<h2><span class="n">3</span>Les paniers</h2>
+<p class="lead">Chaque chambre a un panier marqué. On vide chaque panier tous les jours.</p>
+<ul class="tags">
+<li><b>R</b>Rez-de-chaussée</li>
+<li><b>1</b>Dortoir 1</li>
+<li><b>D2</b>Dortoir 2</li>
+<li><b>3</b>Dortoir 3</li>
+<li><b>4</b>Dortoir 4</li>
+<li><b>O</b>Oustaz</li>
+</ul>
+<div class="stack-list g2" style="margin-top:16px">
+<div class="alert" style="margin:0"><strong>Habits souillés</strong><p>Urine ou saletés très fortes : jamais dans le panier. Ils vont dans un sac noir fermé (sac poubelle).</p></div>
+<div class="card"><h4>Pas de code sur les habits</h4><p>On garde ensemble, dans un même lot, les habits arrivés ensemble, et on les rend à la chambre d’où ils viennent.</p></div>
+</div>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="journee"><div class="wrap">
+<h2><span class="n">4</span>La journée du linge</h2>
+<p class="lead">On lave le linge de 4 chambres à la fois, pour les dernières 24 heures. La machine tourne dès qu’il y a des habits sales en attente.</p>
+<ol class="steps">
+<li><p><b>Dans la journée :</b> on récupère le panier de chaque chambre et les sacs noirs.</p></li>
+<li><p><b>Le soir :</b> l’élève chargé de la nuit lance les lavages en attente.</p></li>
+<li><p><b>Le matin :</b> les travailleurs du linge retirent le linge lavé la veille, chargent le groupe suivant et lancent la machine.</p></li>
+<li><p><b>Ensuite :</b> ils étendent le linge lavé sur les lignes de la terrasse.</p></li>
+<li><p><b>Quand c’est sec :</b> on plie, en gardant chaque lot ensemble, et on le rend à sa chambre.</p></li>
+</ol>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="tri"><div class="wrap">
+<h2><span class="n">5</span>Trier avant de laver</h2>
+<p class="lead">On sépare le linge en 2 groupes, plus les souillés.</p>
+<div class="prog">
+<article><h4>Très sales</h4><dl><dt>Quoi</dt><dd>Habits tachés, boueux, qui sentent fort</dd><dt>Programme</dt><dd>Super Clean + Intensive Wash</dd></dl></article>
+<article><h4>Pas trop sales</h4><dl><dt>Quoi</dt><dd>Habits portés un jour, sans taches</dd><dt>Programme</dt><dd>Super Clean seul, ou Normal + Intensive Wash</dd></dl></article>
+<article class="s"><h4>Souillés</h4><dl><dt>Quoi</dt><dd>Habits avec urine ou saletés très fortes, arrivés en sac noir</dd><dt>Programme</dt><dd>Rinçage d’abord, puis Super Clean + Intensive Wash</dd></dl></article>
+</div>
+<h3>Pendant le tri</h3>
+<ul class="clean">
+<li><b>Vider toutes les poches.</b> Une petite pièce de fer a déjà bloqué la pompe de la machine.</li>
+<li>Fermer les fermetures éclair.</li>
+<li>Ne jamais mettre le sac noir dans la machine : seulement les habits.</li>
+</ul>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="allumer"><div class="wrap">
+<h2><span class="n">6</span>Préparer et allumer</h2>
+<p class="lead">Quatre vérifications avant chaque lavage, puis on charge sans tasser, sans dépasser 13 kg.</p>
+<ol class="photosteps">
+<li><img src="img/prise-c.jpg" alt="La prise de la machine, à côté du tuyau" loading="lazy"><div><p>Vérifier que la machine est <b>branchée</b> à la prise.</p></div></li>
+<li><img src="img/evacuation-c.jpg" alt="Le tuyau d’évacuation dans l’évacuation au sol" loading="lazy"><div><p>Vérifier que le <b>tuyau d’évacuation</b> est bien en place dans l’évacuation au sol.</p></div></li>
+<li><img src="img/robinet-c.jpg" alt="Le robinet derrière la machine" loading="lazy"><div><p>Regarder le <b>robinet</b> d’arrivée d’eau : s’il est fermé, l’ouvrir.</p></div></li>
+<li><img src="img/interrupteur-c.jpg" alt="L’interrupteur mural, bouton vert et bouton rouge" loading="lazy"><div><p>Allumer l’<b>interrupteur mural</b>, puis appuyer sur <b>Power</b>.</p></div></li>
+</ol>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="programme"><div class="wrap">
+<h2><span class="n">7</span>Programmes et lancement</h2>
+<div class="two">
+<ol class="steps">
+<li><p>Appuyer sur <b>Cycle</b> jusqu’au programme voulu.</p></li>
+<li><p>Pour le linge très sale, activer <b>Intensive Wash</b> (le bouton à droite).</p></li>
+<li><p>Régler le <b>niveau d’eau</b> selon la quantité de linge chargée.</p></li>
+<li><p>Régler le <b>rinçage</b> à 2 au minimum.</p></li>
+<li><p>Régler le <b>temps de lavage</b> à 12, 24 ou 30 minutes, selon la quantité et la saleté.</p></li>
+<li><p>Appuyer sur <b>Start/Pause</b>.</p></li>
+</ol>
+<figure class="ph"><img src="img/panneau-c.jpg" alt="Le panneau de commande avec les programmes, Cycle, Power et Start/Pause" loading="lazy"><figcaption>Le panneau : programmes à gauche, Cycle, Power et Start/Pause en bas, Delay End à côté.</figcaption></figure>
+</div>
+<h3>Réglages selon le linge</h3>
+<div class="prog">
+<article><h4>Très sale</h4><dl><dt>Programme</dt><dd>Super Clean + Intensive Wash</dd><dt>Lavage</dt><dd>24 ou 30 min</dd><dt>Rinçage</dt><dd>2 au minimum</dd></dl></article>
+<article><h4>Pas trop sale</h4><dl><dt>Programme</dt><dd>Super Clean seul, ou Normal + Intensive Wash</dd><dt>Lavage</dt><dd>12 ou 24 min</dd><dt>Rinçage</dt><dd>2 au minimum</dd></dl></article>
+<article class="s"><h4>Souillé · étape 1</h4><dl><dt>Programme</dt><dd>Rinse+Spin seul, toutes les autres étapes désactivées</dd><dt>Essorage</dt><dd>1 minute</dd></dl></article>
+<article class="s"><h4>Souillé · étape 2</h4><dl><dt>Programme</dt><dd>Super Clean + Intensive Wash</dd><dt>Lavage</dt><dd>Selon la quantité</dd><dt>Rinçage</dt><dd>2 au minimum</dd></dl></article>
+</div>
+<h3>Autres fonctions, si besoin</h3>
+<p class="lead">Elles sont sur le panneau. Vérifier leur usage exact dans le mode d’emploi Samsung avant de les adopter.</p>
+<div class="stack-list g2 g3">
+<div class="card"><h4>Delay End</h4><p>Choisir l’heure de fin du lavage. Le soir, on règle la fin pour l’arrivée des travailleurs : le linge ne reste pas mouillé toute la nuit.</p></div>
+<div class="card"><h4>Bedding</h4><p>Pour les draps et les couvertures.</p></div>
+<div class="card"><h4>Eco Tub Clean</h4><p>Nettoie le tambour, à vide. Par exemple une fois par mois.</p></div>
+<div class="card"><h4>Delicates</h4><p>Pour les boubous et les habits fins.</p></div>
+<div class="card"><h4>Quick Wash</h4><p>Pour une petite charge peu sale, quand on manque de temps.</p></div>
+<div class="card"><h4>Jeans</h4><p>Pour les pantalons épais.</p></div>
+</div>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="precautions"><div class="wrap">
+<h2><span class="n">8</span>Précautions et pannes</h2>
+<div class="alert"><strong>Arrêter tôt, ne jamais insister</strong><p>Une petite pièce de fer a bloqué l’hélice de la pompe qui évacue l’eau sale. On a insisté, et le moteur de la pompe n’a plus marché, même après le retrait du fer. Il a fallu payer un technicien. Un arrêt rapide aurait évité la panne.</p></div>
+<div class="two">
+<div>
+<h3 style="margin-top:0">Bruit anormal, eau qui ne se vide pas, fortes vibrations ou code d’erreur</h3>
+<ol class="steps">
+<li><p>Appuyer sur <b>Start/Pause</b>, puis sur <b>Power</b>.</p></li>
+<li><p>Éteindre l’interrupteur mural et fermer le robinet.</p></li>
+<li><p>Vérifier le tuyau d’évacuation (pas plié, pas bouché) et le filtre, selon le mode d’emploi.</p></li>
+<li><p>Ne pas relancer si le problème reste : prévenir le responsable du linge, qui appelle un technicien.</p></li>
+<li><p>Noter la panne dans le suivi de maintenance.</p></li>
+</ol>
+</div>
+<div>
+<h3 style="margin-top:0">Ce que dit l’étiquette de sécurité</h3>
+<ul class="clean">
+<li><b>Pas d’habits imperméables ni de tapis en caoutchouc</b> dans la machine : ils la déséquilibrent et peuvent la faire tomber. Les tapis de prière et les pose-pieds avec un dos en caoutchouc ou en plastique se lavent à la main.</li>
+<li><b>Ne pas sortir le linge</b> tant que le tambour tourne, même lentement.</li>
+<li><b>Ne jamais laisser un enfant entrer</b> dans la machine ni jouer avec.</li>
+<li>Rien d’inflammable (essence, alcool) dans ou près de la machine.</li>
+<li>Pas d’eau sur la prise ou l’interrupteur, mains sèches pour brancher.</li>
+</ul>
+<div class="card" style="margin-top:14px"><h4>Pour l’élève chargé de la nuit</h4><p>Il lance seulement le cycle, il n’ouvre pas la machine pendant un cycle, et il prévient un surveillant au moindre problème.</p></div>
+</div>
+</div>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="planning"><div class="wrap">
+<h2><span class="n">9</span>Planning de la semaine</h2>
+<p class="lead">Du lundi au mercredi pour les garçons, le jeudi et le vendredi pour les filles.</p>
+<ul class="days">
+<li><span class="d">Lundi</span><div><span class="who2">Garçons</span><p>Internat principal (garçons)</p></div></li>
+<li><span class="d">Mardi</span><div><span class="who2">Garçons</span><p>Internat principal (garçons)</p></div></li>
+<li><span class="d">Mercredi</span><div><span class="who2">Garçons + oustaz</span><p>Internat principal, puis linge des oustaz, tapis de prière si nécessaire, pose-pieds devant les portes</p></div></li>
+<li class="f"><span class="d">Jeudi</span><div><span class="who2">Filles</span><p>Internat des filles et linge du personnel des filles</p></div></li>
+<li class="f"><span class="d">Vendredi</span><div><span class="who2">Filles</span><p>Internat des filles et linge du personnel des filles</p></div></li>
+<li class="t"><span class="d">Samedi et dimanche</span><div><span class="who2">À définir</span><p>Pas encore fixé</p></div></li>
+</ul>
+<h3>Volume de linge</h3>
+<p>On lave chaque jour le linge des 24 dernières heures de 4 chambres. Pour connaître le volume réel, pesez le linge de chaque groupe pendant une semaine et notez-le dans le cahier du linge (plateforme Hassan).</p>
+<p class="lead">Repère, à vérifier avec la balance : si un élève donne environ 0,5 kg de linge par jour, les 44 garçons des dortoirs 2, 3 et 4 donnent environ 22 kg par jour, soit 2 machines de 13 kg.</p>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="cahier"><div class="wrap">
+<h2><span class="n">10</span>Le cahier du linge</h2>
+<p class="lead">Une ligne par lessive. Le résumé de la semaine passe à la réunion Surveillance et internat du mercredi.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Modèle du cahier du linge, défilement horizontal">
+<table>
+<thead><tr><th scope="col">Date</th><th scope="col">Chambres</th><th scope="col">Groupe</th><th scope="col">Poids</th><th scope="col">Programme et minutes</th><th scope="col">Fait par</th><th scope="col">Problème</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table>
+</div>
+<p class="hint">Sur téléphone, faites glisser le tableau vers la gauche pour voir toutes les colonnes.</p>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+
+<section id="controle"><div class="wrap">
+<h2><span class="n">11</span>Contrôle de fin de journée</h2>
+<ul class="check">
+<li>Plus de linge mouillé oublié dans la machine</li>
+<li>Couvercle laissé ouvert pour sécher le tambour</li>
+<li>Linge sec ramassé sur la terrasse, rien dehors la nuit</li>
+<li>Linge du jour plié et rendu par chambre</li>
+<li>Cahier du linge rempli</li>
+<li>Lessive rangée hors de portée des enfants</li>
+</ul>
+<a class="top-link" href="#sommaire">↑ Retour au sommaire</a>
+</div></section>
+</main>
+
+<a class="fab" id="fab" href="#sommaire" aria-label="Retour au sommaire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Sommaire</a>
+
+<footer><div class="wrap">
+<span><b>Al Amine Academy</b> · Internat · Document interne de l’unité de linge</span>
+<span>Cité des Magistrats, Derrière Kër Yoff, Dakar · alamineacademy.com</span>
+</div></footer>
+
+<script>
+{
+const S=[
+['roles','Qui fait quoi','Les rôles et les noms'],
+['machine','La machine','Le matériel'],
+['paniers','Les paniers','Marques R, 1, D2…'],
+['journee','La journée','Soir, matin, séchage'],
+['tri','Le tri','2 groupes + souillés'],
+['allumer','Allumer','4 vérifications'],
+['programme','Programmes','Réglages et lancement'],
+['precautions','Précautions','Pannes et sécurité'],
+['planning','Planning','Garçons, filles'],
+['cahier','Le cahier','Une ligne par lessive'],
+['controle','Fin de journée','Contrôle du soir']];
+const toc=document.getElementById('toc'),bar=document.getElementById('bar');
+toc.innerHTML=S.map((s,i)=>`<li><a href="#${s[0]}"><b>${i+1}</b><span>${s[1]}<small>${s[2]}</small></span></a></li>`).join('');
+bar.innerHTML=`<a href="#sommaire"><b>≡</b>Sommaire</a>`+S.map((s,i)=>`<a href="#${s[0]}" data-id="${s[0]}"><b>${i+1}</b>${s[1]}</a>`).join('');
+const links=[...bar.querySelectorAll('a[data-id]')];
+const secObs=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;for(const a of links){const on=a.dataset.id===e.target.id;a.toggleAttribute('aria-current',on);if(on){a.setAttribute('aria-current','true');a.scrollIntoView({inline:'center',block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}}},{rootMargin:'-45% 0px -50% 0px'});
+S.forEach(s=>{const el=document.getElementById(s[0]);if(el)secObs.observe(el)});
+const fab=document.getElementById('fab');
+const tocObs=new IntersectionObserver(es=>{for(const e of es)fab.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)});
+tocObs.observe(document.getElementById('sommaire'));
+}
+</script>
+</body>
+</html>
